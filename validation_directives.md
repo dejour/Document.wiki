@@ -20,7 +20,7 @@
   手机和邮箱
 # integerletter
   6-16位数字和字母组合的字符验证
-# blacklis
+# blacklist
   <input type="text" name="fruitName" ng-model="data.fruitName" blacklist="coconuts,bananas,pears" required/>
 # match
   字符匹配验证
